@@ -23,6 +23,17 @@ My commercial product: meter reading for property managers. Readers open a perso
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Claude Vision` `Docker` · **[Documentation →](https://docs.metrivis.itbehrend.de/)** (German)
 
+### 🧹 The Janitor apps
+
+A family of privacy-first Android apps that treat digital clutter as an inbox, not an archive. Everything runs on the device: no account, no backend, no `INTERNET` permission.
+
+- **Screenshot Janitor** works out why each screenshot was taken and whether it has done its job.
+- **Download Janitor** turns the Downloads folder into something you can clear.
+- **Notification Janitor** turns notifications into things you can finish.
+- **Countdown Janitor** gives everything you're looking forward to a countdown, widgets and generated artwork.
+
+`Kotlin` `Android` · coming to Google Play
+
 ### 📫 Get in touch
 
 Looking for a developer for your next website, tool or automation? Visit **[itbehrend.de](https://itbehrend.de)**.

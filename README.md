@@ -17,6 +17,12 @@ I run [**itbehrend.de**](https://itbehrend.de), where I help clients with websit
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+### 📸 Metrivis
+
+My commercial product: meter reading for property managers. Readers open a personal link on their phone and photograph the meters, and image recognition reads the value from the photo, no typing and no account needed. Managers sign in with Microsoft, run reading campaigns, approve the results and export them for the utility providers.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Claude Vision` `Docker` · **[Documentation →](https://docs.metrivis.itbehrend.de/)** (German)
+
 ### 📫 Get in touch
 
 Looking for a developer for your next website, tool or automation? Visit **[itbehrend.de](https://itbehrend.de)**.

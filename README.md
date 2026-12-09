@@ -21,7 +21,7 @@ I run [**itbehrend.de**](https://itbehrend.de), where I help clients with websit
 
 My commercial product: meter reading for property managers. Readers open a personal link on their phone and photograph the meters, and image recognition reads the value from the photo, no typing and no account needed. Managers sign in with Microsoft, run reading campaigns, approve the results and export them for the utility providers.
 
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Claude Vision` `Docker` · **[Documentation →](https://docs.metrivis.itbehrend.de/)** (German)
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Claude Vision` `Docker` · **[Documentation →](https://docs.metrivis.itbehrend.de/en/)**
 
 ### 🧹 The Janitor apps
 
